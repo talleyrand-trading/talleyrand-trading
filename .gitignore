@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+talleyrand-trading-codebase.txt
+.gitignore
+talleyrand-trading-codebase.md
+
+/*/__pycache__
+/*/*/__pycache__

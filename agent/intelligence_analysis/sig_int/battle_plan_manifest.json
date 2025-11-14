@@ -1,0 +1,30 @@
+{
+  "htf_recon": [
+    {
+      "name": "htf_profile_image",
+      "description": "Clean image of the HTF volume profile and price axis.",
+      "path": "data/input/htf/htf_profile.png",
+      "type": "image"
+    },
+    {
+      "name": "htf_profile_csv",
+      "description": "HTF volume profile CSV data (Price, Volume).",
+      "path": "data/input/htf/htf_profile.csv",
+      "type": "csv"
+    },
+    {
+      "name": "htf_bar_data_csv",
+      "description": "HTF bar data CSV (Timestamp, O, H, L, C, V).",
+      "path": "data/input/htf/htf_bars.csv",
+      "type": "csv"
+    },
+    {
+      "name": "mgi_json",
+      "description": "MGI (Market Generated Information) JSON data.",
+      "path": "data/input/htf/mgi_levels.json",
+      "type": "json"
+    }
+  ],
+  "tpo_daily_campaign": [],
+  "execution_frontline": []
+}

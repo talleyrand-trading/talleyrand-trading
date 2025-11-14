@@ -1,0 +1,38 @@
+{
+  "staticLevels": {
+    "daily": {
+      "orHigh": 23538.00,
+      "orLow": 23457.25,
+      "previousDayHigh": 23612.50,
+      "previousDayLow": 23384.75,
+      "previousDayClose": 23498.25
+    },
+    "weekly": {
+      "weeklyHigh": 23756.00,
+      "weeklyLow": 23312.50,
+      "previousWeekHigh": 23892.25,
+      "previousWeekLow": 23456.00,
+      "previousWeekClose": 23678.50
+    },
+    "monthly": {
+      "monthlyHigh": 24156.75,
+      "monthlyLow": 22987.50,
+      "previousMonthHigh": 24312.00,
+      "previousMonthLow": 23156.25,
+      "previousMonthClose": 23789.00
+    },
+    "vRange": {
+      "rangeHigh": 23950.00,
+      "rangeLow": 23350.00,
+      "midPoint": 23650.00
+    },
+    "HTF_VbP": {
+      "poc": 23645.00,
+      "valueAreaHigh": 23696.00,
+      "valueAreaLow": 23546.00,
+      "sessionHigh": 23902.00,
+      "sessionLow": 23402.00,
+      "timestamp": "2025-09-05T15:56:28.878Z"
+    }
+  }
+}

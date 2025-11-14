@@ -1,0 +1,98 @@
+{
+  "intelligence_analyses": [
+    {
+      "name": "htf_recon",
+      "description": "Higher Time Frame Strategic Reconnaissance",
+      "system_prompt_path": "intelligence_analysis/prompts/htf/system_prompt_pathfinder.md",
+      "user_prompt_path": "intelligence_analysis/prompts/htf/prompt_strategic_terrain.md",
+      "output": {
+        "path": "intelligence_analysis/sig_int/output/htf/",
+        "filename": "strategic_terrain",
+        "type": "md"
+      },
+      "intelligence_items": [
+        {
+          "name": "htf_profile_image",
+          "description": "Clean image of the HTF volume profile and price axis.",
+          "path": "intelligence_analysis/sig_int/input/htf/htf_profile.png",
+          "type": "image"
+        },
+        {
+          "name": "htf_profile_md",
+          "description": "HTF volume profile metadata and CSV bin data (Price, Volume), tied to the current Balance Area",
+          "path": "intelligence_analysis/sig_int/input/htf/htf_profile.md",
+          "type": "md"
+        },
+        {
+          "name": "htf_bar_data_csv",
+          "description": "HTF bar data CSV (Timestamp, O, H, L, C, V).",
+          "path": "intelligence_analysis/sig_int/input/htf/htf_bars.csv",
+          "type": "csv"
+        },
+        {
+          "name": "mgi_json",
+          "description": "Market Generated Information JSON data.",
+          "path": "intelligence_analysis/sig_int/input/htf/mgi_levels.json",
+          "type": "json"
+        }
+      ]
+    },
+    {
+      "name": "tpo_daily_campaign",
+      "description": "TPO Daily Campaign Analysis",
+      "system_prompt_path": "intelligence_analysis/prompts/mtf/system_prompt_scout.md",
+      "user_prompt_path": "intelligence_analysis/prompts/mtf/prompt_daily_campaign.md",
+      "output": {
+        "path": "intelligence_analysis/sig_int/output/mtf/",
+        "filename": "daily_campaign",
+        "type": "md"
+      },
+      "intelligence_items": [
+        {
+          "name": "Strategic Terrain Analysis (from Pathfinder)",
+          "description": "Higher time frame strategic reconnaissance.",
+          "path": "intelligence_analysis/sig_int/output/htf/strategic_terrain.md",
+          "type": "md"
+        },
+        {
+          "name": "TPO_Chart_Image",
+          "description": "Image of the TPO chart showing time-based acceptance.",
+          "path": "intelligence_analysis/sig_int/input/mtf/tpo_chart.png",
+          "type": "image"
+        },
+        {
+          "name": "mgi_json",
+          "description": "Market Generated Information JSON data.",
+          "path": "intelligence_analysis/sig_int/input/htf/mgi_levels.json",
+          "type": "json"
+        }
+      ]
+    },
+    {
+      "name": "execution_frontline",
+      "description": "Execution Frontline Analysis",
+      "system_prompt_path": "intelligence_analysis/prompts/system_prompt_pathfinder.md",
+      "user_prompt_path": "intelligence_analysis/prompts/prompt_execution.md",
+      "intelligence_items": [
+        {
+          "name": "Strategic Terrain Analysis (from Pathfinder)",
+          "description": "Higher time frame strategic reconnaissance.",
+          "path": "intelligence_analysis/sig_int/output/htf/strategic_terrain.md",
+          "type": "md"
+        },
+        {
+          "name": "Daily Campaign Analysis (from Scout)",
+          "description": "TPO daily campaign analysis.",
+          "path": "intelligence_analysis/sig_int/output/mtf/daily_campaign.md",
+          "type": "md"
+        },
+        {
+          "name": "mgi_json",
+          "description": "Market Generated Information JSON data.",
+          "path": "intelligence_analysis/sig_int/input/htf/mgi_levels.json",
+          "type": "json"
+        }
+      ]
+    }
+  ]
+}

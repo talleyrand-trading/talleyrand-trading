@@ -1,0 +1,16 @@
+[project]
+name = "agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ag-ui-langgraph>=0.0.18",
+    "dotenv>=0.9.9",
+    "fastapi>=0.120.4",
+    "langchain-anthropic>=1.0.1",
+    "langchain-google-genai>=3.0.0",
+    "langchain-ollama>=1.0.0",
+    "langchain-openai>=1.0.1",
+    "uvicorn>=0.38.0",
+]
